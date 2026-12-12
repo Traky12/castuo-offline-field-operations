@@ -1,6 +1,6 @@
 # CASTÚO Public Surface Boundary
 
-This repository is a bounded public surface of CASTÚO. Its role and any public state are subordinate to the `castuo-evolution` control plane.
+This repository is a bounded public surface of CASTÚO. Its role and any public state are subordinate to the canonical private `Traky12/Castuo-system` technical authority. `castuo-evolution` is an experimental governance framework, not the current source of truth or a deployed control plane.
 
 ## Publicly allowed
 
@@ -16,8 +16,8 @@ Do not publish secrets, credentials, private endpoints, customer data, personal 
 
 ## Governance rule
 
-`Claim != Evidence`. `CURRENT != TARGET`. A green workflow or repository artifact proves only its declared scope. Public claim promotion requires control-plane authorization and human review where configured.
+`Claim != Evidence`. `CURRENT != TARGET`. A green workflow or repository artifact proves only its declared scope. Public claim promotion requires evidence within the declared scope, independent human review and owner authorization.
 
-## Control plane
+## Canonical authority
 
-The authoritative governance source is the private `Traky12/castuo-evolution` repository. This file is explanatory only and must not be used to promote repository state manually.
+The current technical governance authority is the private `Traky12/Castuo-system` repository, as described in [Architecture governance scope](CASTUO_ARCHITECTURE_GOVERNANCE.md). References to experimental governance standards do not transfer approval authority. This file is explanatory only and must not be used to promote repository state manually.
