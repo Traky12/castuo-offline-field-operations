@@ -4,7 +4,7 @@
   "base_commit": "7ffbc200a3fe58f09bd550d3f65c5c5df89afc16",
   "file_count": 27,
   "algorithm": "SHA-256",
-  "global_sha256": "4aa19776876288e3f35cfa69e3b53e1e0c427502b31233b85c209fad1984b54f",
+  "global_sha256": "406de0ce72a2f7003d5d9a46abfbc3babf76d7f4a72c3ca31e3b0c5f6a360009",
   "aggregation": "SHA256(concat(sorted(relative-path UTF-8 + NUL + per-file SHA256 hex + LF)))",
   "self_excluded": true,
   "gitlinks": [],
@@ -84,7 +84,7 @@
     },
     {
       "path": "docs/CASTUO_PUBLIC_SURFACE.md",
-      "sha256": "cb376fe86f4d1929894d4e80534d12c954d8ae070bbf468088214ec98f649246"
+      "sha256": "f292816da50724611178303f6bd5033c1277863722735e5b9328e093ffbcf182"
     },
     {
       "path": "docs/TRACEABILITY_INTEGRATION_V1.md",
