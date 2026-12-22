@@ -304,8 +304,7 @@ Cuatro consecuencias, y las cuatro son de ingeniería antes que de discurso:
 1. **Aislamiento de fallo.** Un demostrador que todavía no ha volado no puede desestabilizar una
    plataforma en producción. Y al revés: un cambio interno de la plataforma no obliga a rehacer
    nada aquí.
-2. **Cadencia propia.** La saca ocurre entre junio y agosto y no se aplaza. Un componente interno
-   habría quedado sujeto al ciclo de la plataforma, que responde a otras prioridades.
+2. **Cadencia propia.** La ventana general de saca es del 15 de mayo al 15 de agosto, ambas fechas inclusive, conforme al Decreto 134/2019, anexo II A.3.2. Puede suspenderse, adelantarse o prorrogarse mediante resolución motivada y por las condiciones de la campaña. El calendario de producto debe comprobar la resolución aplicable; no se presenta la ventana base como permiso ni como fecha inmutable.
 3. **Contrato explícito.** Al ser exterior, la interfaz **tiene que** declararse. Un módulo
    interno comparte esquema y nunca llega a escribir el contrato, que es justo lo que hace que la
    evidencia sea portátil y auditable.

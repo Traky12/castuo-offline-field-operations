@@ -1,0 +1,54 @@
+{
+  "schema": "castuo.sha256-manifest.v1",
+  "scope": "AUTONOMOUS_UAVCOR_SOURCE_DOCS_PR_CHANGESET",
+  "repository": "Traky12/castuo-offline-field-operations",
+  "base_branch": "archive/suber-uav-snapshot",
+  "base_sha": "2e7778a12843f5ed3d73f400173c7bdc7d2c634b",
+  "date": "2026-12-22",
+  "changeset_file_count": 7,
+  "file_count": 6,
+  "total_utf8_bytes": 152179,
+  "files": [
+    {
+      "path": "docs/CASTUO_CORCHO_ESTADO_MAESTRO.md",
+      "sha256": "502f1475fd60f551c3bb11df26f6e1826e11f690d68947987eb63b43a58e45ce",
+      "utf8_bytes": 33202
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "sha256": "d5828bcc1e3b48d39da6fbcc5fa6c0dc833daa6d092688abc309667382f998df",
+      "utf8_bytes": 27719
+    },
+    {
+      "path": "docs/PILOTOS.md",
+      "sha256": "1cb110b04d0353966904efc10e2050689ea21fd9d790586ea6969d3f3701d46c",
+      "utf8_bytes": 6279
+    },
+    {
+      "path": "docs/PLAN_CRECIMIENTO.md",
+      "sha256": "e705ccbf4c616a8bab5a5eb09149357684e77fa1fb1e2fd9a8e3ad93d0056cff",
+      "utf8_bytes": 17966
+    },
+    {
+      "path": "docs/POSICIONAMIENTO_SUBER.md",
+      "sha256": "152b81c34cdb0517c427d3cb2842c671cd344e2cfe45454dd240e612f3c88fcc",
+      "utf8_bytes": 20298
+    },
+    {
+      "path": "docs/publicaciones/suber-uav-dossier.html",
+      "sha256": "2307413f2feb98194e042f4a5ab2a3a15ba2934b4006f383178b344cc68fe3a4",
+      "utf8_bytes": 46715
+    }
+  ],
+  "aggregate_algorithm": "SHA256(UTF8(path + TAB + file_sha256 + LF))",
+  "aggregate_sha256": "c31de95e83a327ab028d1f22e5275ea0f81a1a0d1d0ac166bcd0fc5c173b320f",
+  "manifest_self_hashed": false,
+  "manifest_is_seventh_changeset_file_excluded_from_aggregate": true,
+  "status": "DOCUMENTATION_ONLY_NO_RUNTIME_CHANGE",
+  "field_activity": "BLOCKED",
+  "suber_g1": "NOT_CLOSED",
+  "suber_g2": "NOT_CLOSED",
+  "suber_g3": "NOT_CLOSED",
+  "castuo_g1": "BLOCKED",
+  "castuo_g2": "BLOCKED"
+}

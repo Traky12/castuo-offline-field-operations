@@ -4,6 +4,24 @@ Formato: una entrada por bloque de trabajo. Lo más reciente arriba.
 
 ## [No publicado]
 
+### 2026-12-22 — Reconciliación de ventana forestal, calendario y regulación UAS
+
+**Corregido**
+- Se sustituye «junio–agosto» por la ventana general **15 de mayo–15 de agosto**, ambas fechas inclusive, conforme al Decreto 134/2019, anexo II A.3.2, y la recomendación de CICYTEX.
+- Se actualiza D-06 y las referencias en PLAN_CRECIMIENTO.md, PILOTOS.md, POSICIONAMIENTO_SUBER.md y el dossier HTML.
+- Se replanifica F0–F5 con fechas objetivo y condiciones explícitas; F2/F3/F4 permanecen bloqueadas para vuelo/campo hasta el expediente aplicable.
+- Se separan los escenarios europeos STS-01/STS-02, los antiguos STS-ES que dejaron de ser válidos el 01/01/2026 y los escenarios STS-ES-NE para determinadas actividades no EASA bajo autoridad pública.
+
+**Reconciliado**
+- Fuente autónoma confirmada: este estado maestro en archive/suber-uav-snapshot.
+- Código canónico: castuo-agro-edge/capabilities/suber-uav/; PR #51 fusionada como a7ab478.
+- CI SUBER UAV tests (23/11/2026): 284 pasadas en PostgreSQL 16 con datos sintéticos. No acredita campo ni vuelo.
+
+**Sin cambio**
+- Sin parcela o vuelo autorizados acreditados por esta actualización.
+- No se cierra SUBER-G1…G3 ni los gates G1/G2 del núcleo CASTÚO-SYSTEM.
+- No se declara piloto, validación de campo, certificación ni producción.
+
 ### 2026-11-23 — Mudanza ejecutada: A-11 cerrada (estado maestro v0.12)
 
 **Añadido**

@@ -217,10 +217,12 @@ fijar:
 
 | Ventana | Cuándo | Estado |
 |---|---|---|
-| Saca | junio–agosto | Conocida (D-06) |
+| Saca | 15 de mayo–15 de agosto (ambas fechas inclusive) | Periodo general del Decreto 134/2019, anexo II A.3.2; sujeto a resolución motivada de modificación y condiciones anuales |
 | Cala previa a la saca | antes de la saca de ese año | Depende de A-06 |
 | Vuelo con condiciones comparables entre campañas | `[POR FIJAR EN F0]` | Sin fijar |
 | Ventana fenológica útil para el indicador multiespectral | `[POR FIJAR EN F0, con criterio técnico]` | Sin fijar |
+
+**Reconciliación de ventana (22/12/2026):** no usar «junio–agosto» como regla ni como claim. El periodo general que consta en el Decreto 134/2019, anexo II A.3.2, es del 15 de mayo al 15 de agosto, ambas fechas inclusive. Una resolución motivada puede suspender, adelantar o prorrogar la ventana. Confirmar la resolución aplicable a la campaña antes de planificar vuelos, trabajos de campo o saca.
 
 Consecuencia dura: **perder una ventana cuesta un año.** Por eso la vía C se abre el primer
 día, y por eso el ensayo en seco es obligatorio: llegar a la ventana con el software sin
