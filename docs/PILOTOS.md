@@ -71,12 +71,12 @@ sale de fábrica?
 
 | | |
 |---|---|
-| Ámbito | La saca real de la parcela, campaña de junio–agosto de 2027 |
+| Ámbito | La saca real de la parcela, ventana general 15/05–15/08/2027, sujeta a resolución motivada |
 | Entrada | Registro en el tajo, apilado, entrada en fábrica, resultado del proceso |
 | Salida | Cadena de custodia completa y verificable por un tercero |
 | Fase | F4 y F5 |
 | Gate | **G3 — campaña registrada**: cada lote industrial se resuelve hasta los pies que lo componen, y la verificación del paquete exportado no falla |
-| Depende de | **A-07 (interlocutor industrial)**, aplicación Android, marca física superviviente |
+| Depende de | **A-07 (interlocutor industrial)**, aplicación Android, marca física superviviente, autorización del titular, régimen forestal aplicable y expediente UAS si se realizan vuelos |
 | Entidades nuevas | `harvest_event` completo, `cork_lot`, `industrial_process`, `industrial_result` |
 | Lo que NO demuestra | **La correlación monte–fábrica.** Ver ADR-028 |
 
@@ -103,3 +103,9 @@ siguiente.
 Y en ningún caso, tras ninguno de los tres: «el dron detecta enfermedades y determina
 automáticamente la calidad del corcho».
 <!-- lexico:on -->
+
+## Nota de calendario y bloqueos — 22/12/2026
+
+La ventana base de saca es 15 de mayo–15 de agosto, ambas fechas inclusive (Decreto 134/2019, anexo II A.3.2); puede ser modificada mediante resolución motivada. No equivale a una autorización de aprovechamiento ni de vuelo.
+
+La campaña 2027 solo se ejecutará si se cierran previamente el expediente de parcela, responsabilidades, documentación forestal, régimen UAS, medidas de seguridad, tratamiento de datos y criterios de aceptación. Sin ello, Piloto 3 permanece BLOCKED y se reprograma a la siguiente campaña. No se omite ni comprime ningún gate.

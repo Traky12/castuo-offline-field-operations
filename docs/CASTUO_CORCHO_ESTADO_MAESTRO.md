@@ -8,11 +8,19 @@ de sus treinta y seis módulos. Entrega su resultado como paquete verificable, n
 **Estado de la capacidad (README):** N2 – Prepared · objetivo N5 – Pilot
 **Estado del demostrador:** pre-prototipo, sin vuelos de ensayo.
 Núcleo de evidencia implementado, endurecido y probado con datos sintéticos.
-**Documento:** v0.12 · 2026-11-23
+**Documento:** v0.13 · 2026-12-22
 **Promotor:** CASTÚO-SYSTEM
 
 Este archivo es la fuente de verdad del proyecto entre sesiones. Los artefactos enlazados al
 final son capturas de trabajo; no sustituyen a este documento ni al repositorio.
+
+**Reconciliación documental 22/12/2026:** se confirma como fuente de verdad autónoma este archivo, en la rama archive/suber-uav-snapshot. El código se trasladó a Traky12/castuo-agro-edge/capabilities/suber-uav/ mediante PR #51, fusionada en a7ab47815bf9a3dac0050815be17ef943670c90b. La ejecución SUBER UAV tests #45272742090 terminó correctamente el 23/11/2026: 284 pruebas pasadas en PostgreSQL 16, con datos sintéticos. Esto no acredita vuelos, datos reales, autorización, piloto ni validación de campo. La línea de código canónica no debe duplicarse en este repositorio de archivo.
+
+**Regla de nombre:** la fuente autónoma conserva SUBER UAV como nombre de producto según ADR-025. UAVcor se utiliza en la documentación de integración como denominación de la iniciativa/vertical. No se da por modificado ADR-025 ni la marca sin una decisión explícita.
+
+**Marco UAS revisado 22/12/2026:** los escenarios nacionales EASA STS-ES-01/02 dejaron de ser utilizables desde el 01/01/2026. Los escenarios europeos STS-01/STS-02 y la autorización operacional se aplican solo cuando el perfil de operación encaja en sus condiciones. Los escenarios nacionales STS-ES-NE son un régimen distinto para determinadas actividades o servicios no EASA bajo control/responsabilidad de una autoridad pública; no se presumen aplicables a un aprovechamiento forestal comercial. Determinarlo por operación con el operador competente y AESA.
+
+**Marco forestal revisado 22/12/2026:** el periodo general 15/05–15/08 se confirma en el Decreto 134/2019, anexo II A.3.2. El Decreto-ley 5/2025, art. 50, modificó los arts. 11 y 20 del Decreto 134/2019: incluye los descorches A.3.2 en declaración responsable y mantiene la autorización para descorches que no alcancen el turno mínimo de nueve años. La aplicación depende de la finca, turno y circunstancias concretas; comprobar resolución y trámite antes de actuar.
 
 Documentos que dependen de este: `POSICIONAMIENTO_SUBER.md` (discurso y léxico),
 `MODELO_DATOS_SECTORIAL.md` (dominio), `PILOTOS.md` (los tres pilotos),
@@ -82,7 +90,7 @@ decisión de diseño o hipótesis, salvo donde se indique lo contrario de forma 
 | D-03 | Captura: **móvil Android offline + estación Pi 5** | Dos códigos que mantener; refleja el trabajo real |
 | D-04 | Demostrador de marzo: **bucle completo con datos mixtos** | Exige el campo `origen` desde la primera migración |
 | D-05 | Verificación por terceros mediante **sello RFC 3161**, no cadena propia | Verificable hoy; el anclaje en cadena queda como opción posterior |
-| D-06 | Horizonte: **saca de junio–agosto de 2027** | El calendario del monte ordena las fases, no al revés |
+| D-06 | Ventana base de saca: **15 de mayo–15 de agosto, ambas fechas inclusive**; sujeta a modificación por resolución motivada | El calendario del monte ordena las fases, no al revés; comprobar la resolución aplicable a la campaña 2027 antes de programar |
 | D-07 | Posicionamiento: **capa de diagnóstico y trazabilidad del alcornocal**, alineada con el Plan de Calas | El dron deja de ser el argumento; el activo es la serie y el vínculo |
 | D-08 | El modelo sectorial es **capa de dominio**, no rediseño del núcleo (ADR-026) | Dos vocabularios que mantener; el núcleo probado no se toca |
 | D-09 | La clase de calidad **se registra con método y autoría**, no se infiere (ADR-027) | La frase prohibida deja de ser sostenible con el propio dato |
@@ -185,17 +193,24 @@ Riesgos de ingeniería, no de hipótesis: el Pi 5 se estrangula por temperatura 
 julio; la nube de puntos de una jornada ocupa gigabytes y no sube durante la campaña; la pérdida
 del Pi sin copia diaria cifrada perdería una campaña entera.
 
-## 8. Calendario
+## 8. Calendario replanificado — corte 22/12/2026
 
-| Fase | Cuándo | Cierre | Piloto |
+El calendario anterior (F0 sep–oct 2026 y referencias posteriores a junio–agosto) no se considera cerrado: sus fechas objetivo han vencido o estaban expresadas con una ventana incorrecta. Se replanifica sin saltar gates ni convertir fechas objetivo en permisos.
+
+| Fase | Fecha objetivo revisada | Cierre / evidencia | Estado y condición |
 |---|---|---|---|
-| F0 Definición y protocolo | sep–oct 2026 | Protocolo firmado, parcela comprometida, respuesta de Trazalia, acuerdo A-06 | — |
-| F1 Banco de sensores | nov 2026–ene 2027 | **G1** captura repetible | Piloto 1 |
-| F2 Vuelo de contraste | feb–mar 2027 | **G2** concordancia sobre umbral | Piloto 2 |
-| F3 Captura del «antes» | abr–may 2027 | Dato pre-saca verificado | — |
-| F4 Campaña real | jun–ago 2027 | **G3** campaña registrada | Piloto 3 |
-| F5 Análisis y contraste sectorial | sep–oct 2027 | Decisión sobre 2028 | Piloto 3 |
+| F0 Definición y protocolo | 15/01/2027 | Protocolo versionado, criterios previos, decisión sobre parcela, respuesta A-06 y responsables aceptados | PENDING; coordinación documental provisional de Traky12. No se presume parcela ni acuerdo |
+| F1 Banco de sensores | 15/02/2027 | Inventario, configuración, referencias/calibración disponibles y ensayo en seco de captura repetible (G1) | PENDING; ensayo de banco/sintético, sin declarar medición de campo |
+| F2 Contraste | 31/03/2027 | Ensayo en seco del contraste y umbral previo (G2); vuelo real solo si el operador acredita el régimen UAS | BLOCKED para vuelo real hasta expediente y autorización/declaración aplicable |
+| F3 Preparación pre-saca | 30/04/2027 | Evidencia previa, protocolo, seguridad, parcela y permisos revisados | BLOCKED hasta aprobación del titular y cierre de requisitos forestales y UAS |
+| F4 Campaña de saca 2027 | 15/05–15/08/2027 (ventana general base) | Captura y registro de campaña (G3) únicamente con autorizaciones y condiciones vigentes | BLOCKED hasta cierre de F3; si no se llega, no se comprime el gate: se reprograma |
+| F5 Análisis | 30/09/2027 | Informe acotado de campaña, discrepancias y decisión sobre segunda campaña | PENDING; si no hubo captura autorizada en 2027, no hay resultado de campo de esa campaña; la comparación longitudinal pasa a campañas posteriores |
 
+**Ventana forestal:** el anexo II, actuación A.3.2, del Decreto 134/2019 fija como periodo general el 15 de mayo–15 de agosto, ambas fechas inclusive, y permite que la Dirección General competente lo modifique mediante resolución motivada. CICYTEX recoge la misma ventana como recomendación técnica. La fecha concreta de 2027 debe confirmarse antes de programar: la ventana base no es un permiso ni impide una modificación anual.
+
+**Condición para el escenario longitudinal:** la campaña 2027 sería la primera referencia real, solo si F3 y F4 se autorizan y ejecutan. La segunda campaña necesaria para comparar la reidentificación entre campañas corresponde, como pronto, a 2028. No se afirmará validación longitudinal en 2027. Si se pierde la ventana 2027, se desplaza el ciclo: no se sustituye por datos sintéticos ni por adelantar gasto.
+
+Las fases M0–M7 de integración con CASTÚO-SYSTEM están en el roadmap complementario de la PR #853 y la issue #855. No sustituyen las fases F0–F5 ni los gates propios SUBER-G1…G3. Esos gates no son los gates G1/G2 del núcleo CASTÚO-SYSTEM.
 ## 9. Criterios de aceptación vigentes
 
 Un incremento no está terminado porque la demo funcione:
