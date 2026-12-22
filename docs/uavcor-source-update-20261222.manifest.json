@@ -5,43 +5,45 @@
   "base_branch": "archive/suber-uav-snapshot",
   "base_sha": "2e7778a12843f5ed3d73f400173c7bdc7d2c634b",
   "date": "2026-12-22",
+  "changeset_file_count": 7,
   "file_count": 6,
   "total_utf8_bytes": 152179,
   "files": [
     {
       "path": "docs/CASTUO_CORCHO_ESTADO_MAESTRO.md",
-      "sha256": "fcc48b1ec8ff7ad820be72d90e6c8ff4697d0525c87a2a41e5f2df865de8d69f",
+      "sha256": "502f1475fd60f551c3bb11df26f6e1826e11f690d68947987eb63b43a58e45ce",
       "utf8_bytes": 33202
     },
     {
       "path": "docs/CHANGELOG.md",
-      "sha256": "7e8efdd440fd17e486ec4a6e1f9187fac0859ff372a7b1fbea73844f70857126",
+      "sha256": "d5828bcc1e3b48d39da6fbcc5fa6c0dc833daa6d092688abc309667382f998df",
       "utf8_bytes": 27719
     },
     {
       "path": "docs/PILOTOS.md",
-      "sha256": "1f70950cdc7ebd09bad599111362e9c0646be0e5b7101ec6bcbe0040ec20b2a0",
+      "sha256": "1cb110b04d0353966904efc10e2050689ea21fd9d790586ea6969d3f3701d46c",
       "utf8_bytes": 6279
     },
     {
       "path": "docs/PLAN_CRECIMIENTO.md",
-      "sha256": "afb7b2715e4aabf1b30bdd5401a402aba808db1c99f343bd0974e54a3bbf4d46",
+      "sha256": "e705ccbf4c616a8bab5a5eb09149357684e77fa1fb1e2fd9a8e3ad93d0056cff",
       "utf8_bytes": 17966
     },
     {
       "path": "docs/POSICIONAMIENTO_SUBER.md",
-      "sha256": "abbaa6a61d167efdc7d930808c213564d023d4cbae79a781d6ab1e0b748bf018",
+      "sha256": "152b81c34cdb0517c427d3cb2842c671cd344e2cfe45454dd240e612f3c88fcc",
       "utf8_bytes": 20298
     },
     {
       "path": "docs/publicaciones/suber-uav-dossier.html",
-      "sha256": "3616176dd2e80c74cbaa0e64320f1eff16a0398a20e7c657c8a799b7274ecff4",
+      "sha256": "2307413f2feb98194e042f4a5ab2a3a15ba2934b4006f383178b344cc68fe3a4",
       "utf8_bytes": 46715
     }
   ],
   "aggregate_algorithm": "SHA256(UTF8(path + TAB + file_sha256 + LF))",
-  "aggregate_sha256": "b2203c7fc65205ff57bde7cd19ec413e45467f5f665dd0b0370a8a100e6f429e",
+  "aggregate_sha256": "c31de95e83a327ab028d1f22e5275ea0f81a1a0d1d0ac166bcd0fc5c173b320f",
   "manifest_self_hashed": false,
+  "manifest_is_seventh_changeset_file_excluded_from_aggregate": true,
   "status": "DOCUMENTATION_ONLY_NO_RUNTIME_CHANGE",
   "field_activity": "BLOCKED",
   "suber_g1": "NOT_CLOSED",
